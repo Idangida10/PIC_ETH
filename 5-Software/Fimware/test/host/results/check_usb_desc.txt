@@ -1,0 +1,57 @@
+ELF /mnt/c/Users/Idan/Desktop/PIC_ETH/5-Software/Fimware/build/pic_eth.elf
+firmware 1.1.0, USB_HIGH_SPEED 0
+  ok    descriptor tables found in the ELF
+  ok    serial descriptor buffer 26 bytes (RAM)
+device descriptor: 12 01 00 02 ef 02 01 40 d8 04 0a 00 10 01 01 02 03 01
+  ok    bLength 18, bDescriptorType 1
+  ok    bcdUSB 2.00
+  ok    class EF/02/01 (Miscellaneous, IAD) -> composite driver + usbser.sys
+  ok    bMaxPacketSize0 64
+  ok    idVendor:idProduct 04D8:000A = board_config.h
+  WARN  VID:PID 04D8:000A is Microchip's example CDC ID (placeholder): use an assigned PID before production
+  ok    bcdDevice 0x0110 = firmware version
+  ok    iManufacturer 1, iProduct 2, iSerialNumber 3
+  ok    bNumConfigurations 1
+configuration (full speed): 09 02 4b 00 02 01 00 c0 fa 08 0b 00 02 02 02 00 00 09 04 00 00 01 02 02 00 00 05 24 00 10 01 05 24 01 00 01 04 24 02 02 05 24 06 00 01 07 05 82 03 10 00 10 09 04 01 00 02 0a 00 00 00 07 05 81 02 40 00 00 07 05 01 02 40 00 00
+  ok    full speed: every bLength >= 2 and inside the table
+  ok    full speed: bDescriptorType 2
+  ok    full speed: wTotalLength 75 = table length 75 = 75
+  ok    full speed: bConfigurationValue 1
+  ok    full speed: bmAttributes 0xC0 (bit 7 set, reserved 0)
+  ok    full speed: no remote wake-up (errata: not supported)
+  ok    full speed: bMaxPower 500 mA <= 500 mA
+  ok    full speed: type 2 bLength 9 = 9
+  ok    full speed: type 11 bLength 8 = 8
+  ok    full speed: type 4 bLength 9 = 9
+  ok    full speed: type 5 bLength 7 = 7
+  ok    full speed: type 4 bLength 9 = 9
+  ok    full speed: type 5 bLength 7 = 7
+  ok    full speed: type 5 bLength 7 = 7
+  ok    full speed: one interface association descriptor
+  ok    full speed: IAD right after the configuration descriptor
+  ok    full speed: IAD bFirstInterface 0, bInterfaceCount 2
+  ok    full speed: IAD function class 02/02 (CDC ACM)
+  ok    full speed: IAD protocol 00 (not an AT modem: no ModemManager probing on Linux)
+  ok    full speed: bNumInterfaces 2 = interfaces found
+  ok    full speed: interface 0 bNumEndpoints 1 = endpoints found
+  ok    full speed: interface 1 bNumEndpoints 2 = endpoints found
+  ok    full speed: endpoint addresses unique ['0x82', '0x81', '0x01']
+  ok    full speed: interface 0 class 02/02/00 -> usbser.inf compatible ID USB\Class_02&SubClass_02
+  ok    full speed: interface 1 class 0A/00/00
+  ok    full speed: CDC header first
+  ok    full speed: bcdCDC 1.10
+  ok    full speed: call management, ACM, union present
+  ok    full speed: call management data interface 1
+  ok    full speed: ACM bmCapabilities line coding + control line state (0x02)
+  ok    full speed: union control 0, subordinate 1
+  ok    full speed: notification endpoint 0x82 interrupt
+  ok    full speed: notification wMaxPacketSize 16, bInterval 16
+  ok    full speed: bulk 0x01 OUT and 0x81 IN, 64 bytes
+high-speed configuration and device qualifier: not linked (full-speed build)
+string 0: 04 03 09 04
+  ok    language ID 0x0409
+string 1/2: 10 03 50 00 49 00 43 00 5f 00 45 00 54 00 48 00
+  ok    string bLength / type
+  ok    manufacturer = product = "PIC_ETH"
+
+0 failed, 1 warning(s)

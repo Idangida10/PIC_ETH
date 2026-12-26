@@ -1,0 +1,95 @@
+PIC_ETH pic-eth-a1b2c3 FW 1.1.0 - type help
+pic_eth> help
+Commands (a line starting with { is a JSON request, as over UDP):
+  status                      board status
+  watch [ms] [full]           status line every ms (default 1000, min 100),
+                              'full' = whole status; any key stops
+  gpio                        all J3/J4 pins
+  gpio <pin>                  one pin (pin = J3.3, RB0, AN0, ...)
+  gpio <pin> in|out|an [up|down|none] [od] [0|1]   set the mode
+  gpio <pin> 0|1              drive an output pin
+  adc [pin]                   analog inputs (mV)
+  led                         LED modes
+  led 1|2 auto|on|off|blink   set LED 1 (green) or 2 (yellow)
+  identify [s]                blink both LEDs (default 10 s)
+  selftest                    run the self-test
+  config                      stored network settings
+  config set <key> <value> ... [apply]
+                              keys: ip_mode dhcp|static, ip, mask, gw, name
+  config reset                factory network settings (asks y/N)
+  i2c scan                    I2C addresses that answer
+  reboot                      restart the board (asks y/N)
+  version                     firmware version
+Any baud rate works, e.g. 921600 or 3000000: the port is virtual and the
+real speed is the USB full-speed bus, 12 Mbit/s.
+pic_eth> version
+PIC_ETH firmware 1.1.0 (build Dec  5 2026 12:40:14), protocol 1, board hw B
+USB 04d8:000a CDC-ACM, full speed
+pic_eth> status
+PIC_ETH pic-eth-a1b2c3   hw B   FW 1.1.0   build Dec  5 2026 12:40:13
+  power      poe   (PWR_SRC_POE pin 1)
+  ethernet   link up, 100 Mbit/s full duplex   PHY addr 0 id 0007:c131
+  mac        04:91:62:a1:b2:c3 (eeprom)
+  ipv4       192.168.1.57 / 255.255.255.0   gw 192.168.1.1   dns 192.168.1.1
+  ip mode    dhcp (stored: dhcp)   server 192.168.1.1   lease 3500 s
+  usb        full speed, port open (DTR), baud 921600 (any value works)
+             rx 20 B   tx 1485 B   dropped lines 0
+  temp       41.5 C   avdd 3301 mV   sysclk 200.00 MHz
+  uptime     0d 01:02:03 (3723 s)
+  reset      por   watchdog on
+  selftest   PASS   (fail mask 0x0000)
+  counters   frames rx 1234 tx 567   dropped 1   errors 0   commands 44
+  leds       1 green auto   2 yellow blink   button released
+pic_eth> gpio
+  pin   header adc   mode    pull  od   value
+  RB0   J3.3   AN0   analog  none  no   -
+  RB1   J3.4   AN1   analog  none  no   -
+  RB2   J3.5   AN2   analog  none  no   -
+  RB3   J3.6   AN3   analog  none  no   -
+  RB4   J3.7   AN4   analog  none  no   -
+  RB5   J3.8   AN45  analog  none  no   -
+  RB8   J3.9   AN48  analog  none  no   -
+  RB9   J3.10  AN49  analog  none  no   -
+  RB10  J3.11  AN5   analog  none  no   -
+  RB11  J3.12  AN6   analog  none  no   -
+  RB12  J3.13  AN7   analog  none  no   -
+  RG6   J4.3   -     in      none  no   0
+  RG7   J4.4   -     in      none  no   0
+  RG8   J4.5   -     in      none  no   0
+  RG9   J4.6   -     in      none  no   0
+  RD9   J4.7   -     in      none  no   0
+  RD10  J4.8   -     in      none  no   0
+  RD2   J4.9   -     in      none  no   0
+  RD3   J4.10  -     in      none  no   0
+  RF3   J4.16  -     in      none  no   0
+pic_eth> gpio J4.3 out 1
+  pin   header adc   mode    pull  od   value
+  RG6   J4.3   -     out     none  no   1
+pic_eth> adc AN1
+  vref 3301 mV
+  pin   header ch     raw    mV
+  RB1   J3.4   AN1    44     35
+pic_eth> selftest
+  selftest PASS   (fail mask 0x0000)
+  bit  test        class  result  detail
+    0  clock       fault  pass    sysclk 200.00 MHz
+    1  sosc        fault  pass    32768 Hz running
+    2  eeprom_mac  fault  pass    04:91:62:a1:b2:c3
+    3  phy_id      fault  pass    addr 0 id 0007:c131
+    4  link        info   yes     100 Mbit/s full duplex
+    5  adc_vref    fault  pass    AVDD 3301 mV
+    6  temp        fault  pass    41.5 C
+    7  config      info   yes     stored settings
+    8  usb         info   yes     clock ok, configured, port open
+pic_eth> i2c scan
+  I2C5 (on-board bus): 0x50 0x51 0x52 0x53
+pic_eth> watch 500
+watch every 500 ms - press any key to stop
+   uptime s power   link ip               temp  avdd  J3 3..13     J4 3..16   RB0  RB1  RB2  RB3  RB4  RB5  RB8  RB9 RB10 RB11 RB12
+     3723.0 poe     100F 192.168.1.57     41.5  3301  aaaaaaaaaaa  100000000    6   35   65   95  125 1348 1437 1467  155  185  214
+     3723.5 poe     100F 192.168.1.57     41.5  3301  aaaaaaaaaaa  100000000    6   35   65   95  125 1348 1437 1467  155  185  214
+     3724.0 poe     100F 192.168.1.57     41.5  3301  aaaaaaaaaaa  100000000    6   35   65   95  125 1348 1437 1467  155  185  214
+     3724.5 poe     100F 192.168.1.57     41.5  3301  aaaaaaaaaaa  100000000    6   35   65   95  125 1348 1437 1467  155  185  214
+watch stopped
+pic_eth> 
+{"v":1,"seq":1,"cmd":"gpio_get","ok":true,"pin":"RG6","hdr":"J4.3","an":null,"mode":"out","pull":"none","od":false,"value":1}

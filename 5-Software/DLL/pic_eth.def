@@ -1,0 +1,30 @@
+; pic_eth.def - exports of pic_eth.dll 1.0.1 (undecorated __stdcall names)
+LIBRARY pic_eth
+EXPORTS
+    pic_eth_version              @1
+    pic_eth_strerror             @2
+    pic_eth_last_error           @3
+    pic_eth_discover             @4
+    pic_eth_open                 @5
+    pic_eth_open_mac             @6
+    pic_eth_set_timeout          @7
+    pic_eth_close                @8
+    pic_eth_request              @9
+    pic_eth_last_reply           @10
+    pic_eth_status               @11
+    pic_eth_selftest             @12
+    pic_eth_gpio_get             @13
+    pic_eth_gpio_mode            @14
+    pic_eth_gpio_set             @15
+    pic_eth_adc_read             @16
+    pic_eth_led                  @17
+    pic_eth_identify             @18
+    pic_eth_reboot               @19
+    pic_eth_config_get           @20
+    pic_eth_config_set           @21
+    pic_eth_config_reset         @22
+    pic_eth_i2c_scan             @23
+    pic_eth_i2c_xfer             @24
+    pic_eth_json_get             @25
+    pic_eth_json_get_int         @26
+    pic_eth_json_get_double      @27

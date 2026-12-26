@@ -1,0 +1,115 @@
+@000
+#000 bcast=1 len=231 {"v":1,"seq":1,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1}
+@001
+#001 bcast=1 len=231 {"v":1,"seq":0,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1}
+@002
+@003
+@004
+@005
+#005 bcast=0 len=231 {"v":1,"seq":4,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1}
+@006
+#006 bcast=0 len=688 {"v":1,"seq":5,"cmd":"status","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1,"build":"Dec  5 2026 12:40:11","mac_src":"eeprom","gw":"192.168.1.1","dns":"192.168.1.1","dhcp_server":"192.168.1.1","lease_s":3500,"cfg_mode":"dhcp","speed":100,"duplex":"full","phy_addr":0,"phy_id":"0007:c131","pwr_pin":1,"pwr_detect":true,"button":0,"temp_c":41.5,"vdd_mv":3301,"sysclk_hz":200000000,"reset":"por","wdt":true,"selftest":{"pass":true,"mask":0,"fail":[]},"counters":{"rx":1234,"tx":567,"rx_drop":1,"rx_err":0,"cmds":4},"leds":["auto","auto"]}
+@007
+#007 bcast=0 len=688 {"v":1,"seq":5,"cmd":"status","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1,"build":"Dec  5 2026 12:40:11","mac_src":"eeprom","gw":"192.168.1.1","dns":"192.168.1.1","dhcp_server":"192.168.1.1","lease_s":3500,"cfg_mode":"dhcp","speed":100,"duplex":"full","phy_addr":0,"phy_id":"0007:c131","pwr_pin":1,"pwr_detect":true,"button":0,"temp_c":41.5,"vdd_mv":3301,"sysclk_hz":200000000,"reset":"por","wdt":true,"selftest":{"pass":true,"mask":0,"fail":[]},"counters":{"rx":1234,"tx":567,"rx_drop":1,"rx_err":0,"cmds":4},"leds":["auto","auto"]}
+@008
+#008 bcast=0 len=688 {"v":1,"seq":5,"cmd":"status","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1,"build":"Dec  5 2026 12:40:11","mac_src":"eeprom","gw":"192.168.1.1","dns":"192.168.1.1","dhcp_server":"192.168.1.1","lease_s":3500,"cfg_mode":"dhcp","speed":100,"duplex":"full","phy_addr":0,"phy_id":"0007:c131","pwr_pin":1,"pwr_detect":true,"button":0,"temp_c":41.5,"vdd_mv":3301,"sysclk_hz":200000000,"reset":"por","wdt":true,"selftest":{"pass":true,"mask":0,"fail":[]},"counters":{"rx":1234,"tx":567,"rx_drop":1,"rx_err":0,"cmds":5},"leds":["auto","auto"]}
+@009
+#009 bcast=0 len=688 {"v":1,"seq":5,"cmd":"status","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5,"build":"Dec  5 2026 12:40:11","mac_src":"eeprom","gw":"192.168.1.1","dns":"192.168.1.1","dhcp_server":"192.168.1.1","lease_s":3500,"cfg_mode":"dhcp","speed":100,"duplex":"full","phy_addr":0,"phy_id":"0007:c131","pwr_pin":1,"pwr_detect":true,"button":0,"temp_c":41.5,"vdd_mv":3301,"sysclk_hz":200000000,"reset":"por","wdt":true,"selftest":{"pass":true,"mask":0,"fail":[]},"counters":{"rx":1234,"tx":567,"rx_drop":1,"rx_err":0,"cmds":6},"leds":["auto","auto"]}
+@010
+#010 bcast=0 len=88 {"v":1,"seq":0,"ok":false,"err":"bad_json","msg":"request must be one flat JSON object"}
+@011
+@012
+#012 bcast=0 len=67 {"v":1,"seq":6,"ok":false,"err":"missing_arg","msg":"cmd required"}
+@013
+#013 bcast=0 len=95 {"v":1,"seq":7,"cmd":"discover","ok":false,"err":"version","msg":"protocol version 1 expected"}
+@014
+@015
+#015 bcast=1 len=231 {"v":1,"seq":9,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5}
+@016
+#016 bcast=1 len=232 {"v":1,"seq":10,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5}
+@017
+@018
+@019
+@020
+#020 bcast=0 len=84 {"v":1,"seq":14,"cmd":"nope","ok":false,"err":"unknown_cmd","msg":"unknown command"}
+@021
+#021 bcast=0 len=1353 {"v":1,"seq":15,"cmd":"gpio_get","ok":true,"pins":[{"pin":"RB0","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB1","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB2","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB3","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB4","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB5","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB8","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB9","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB10","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB11","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RB12","mode":"analog","pull":"none","od":false,"value":null},{"pin":"RG6","mode":"in","pull":"none","od":false,"value":0},{"pin":"RG7","mode":"in","pull":"none","od":false,"value":0},{"pin":"RG8","mode":"in","pull":"none","od":false,"value":0},{"pin":"RG9","mode":"in","pull":"none","od":false,"value":0},{"pin":"RD9","mode":"in","pull":"none","od":false,"value":0},{"pin":"RD10","mode":"in","pull":"none","od":false,"value":0},{"pin":"RD2","mode":"in","pull":"none","od":false,"value":0},{"pin":"RD3","mode":"in","pull":"none","od":false,"value":0},{"pin":"RF3","mode":"in","pull":"none","od":false,"value":0}]}
+@022
+#022 bcast=0 len=133 {"v":1,"seq":16,"cmd":"gpio_get","ok":true,"pin":"RB0","hdr":"J3.3","an":"AN0","mode":"analog","pull":"none","od":false,"value":null}
+@023
+#023 bcast=0 len=108 {"v":1,"seq":17,"cmd":"gpio_get","ok":false,"err":"bad_pin","msg":"unknown pin (use e.g. RB0, J3.3 or AN0)"}
+@024
+#024 bcast=0 len=127 {"v":1,"seq":18,"cmd":"gpio_mode","ok":true,"pin":"RG6","hdr":"J4.3","an":null,"mode":"out","pull":"none","od":false,"value":1}
+@025
+#025 bcast=0 len=126 {"v":1,"seq":19,"cmd":"gpio_set","ok":true,"pin":"RG6","hdr":"J4.3","an":null,"mode":"out","pull":"none","od":false,"value":0}
+@026
+#026 bcast=0 len=108 {"v":1,"seq":20,"cmd":"gpio_set","ok":false,"err":"pin_mode","msg":"pin is not in mode out (use gpio_mode)"}
+@027
+#027 bcast=0 len=99 {"v":1,"seq":21,"cmd":"gpio_mode","ok":false,"err":"bad_arg","msg":"pull must be none, up or down"}
+@028
+#028 bcast=0 len=93 {"v":1,"seq":22,"cmd":"gpio_mode","ok":false,"err":"bad_arg","msg":"pin has no analog input"}
+@029
+#029 bcast=0 len=124 {"v":1,"seq":23,"cmd":"gpio_mode","ok":true,"pin":"RG8","hdr":"J4.5","an":null,"mode":"in","pull":"up","od":false,"value":1}
+@030
+#030 bcast=0 len=90 {"v":1,"seq":24,"cmd":"gpio_mode","ok":false,"err":"bad_arg","msg":"od only for mode out"}
+@031
+#031 bcast=0 len=553 {"v":1,"seq":25,"cmd":"adc_read","ok":true,"vref_mv":3301,"adc":[{"pin":"RB0","ch":"AN0","raw":7,"mv":6},{"pin":"RB1","ch":"AN1","raw":44,"mv":35},{"pin":"RB2","ch":"AN2","raw":81,"mv":65},{"pin":"RB3","ch":"AN3","raw":118,"mv":95},{"pin":"RB4","ch":"AN4","raw":155,"mv":125},{"pin":"RB5","ch":"AN45","raw":1672,"mv":1348},{"pin":"RB8","ch":"AN48","raw":1783,"mv":1437},{"pin":"RB9","ch":"AN49","raw":1820,"mv":1467},{"pin":"RB10","ch":"AN5","raw":192,"mv":155},{"pin":"RB11","ch":"AN6","raw":229,"mv":185},{"pin":"RB12","ch":"AN7","raw":266,"mv":214}]}
+@032
+#032 bcast=0 len=108 {"v":1,"seq":26,"cmd":"adc_read","ok":true,"vref_mv":3301,"adc":[{"pin":"RB1","ch":"AN1","raw":44,"mv":35}]}
+@033
+#033 bcast=0 len=90 {"v":1,"seq":27,"cmd":"adc_read","ok":false,"err":"bad_arg","msg":"samples must be 1..64"}
+@034
+#034 bcast=0 len=111 {"v":1,"seq":28,"cmd":"adc_read","ok":false,"err":"pin_mode","msg":"pin is not in mode analog (use gpio_mode)"}
+@035
+#035 bcast=0 len=58 {"v":1,"seq":29,"cmd":"led","ok":true,"led":1,"mode":"on"}
+@036
+#036 bcast=0 len=99 {"v":1,"seq":30,"cmd":"led","ok":false,"err":"bad_arg","msg":"led must be 1 (green) or 2 (yellow)"}
+@037
+#037 bcast=0 len=103 {"v":1,"seq":31,"cmd":"led","ok":false,"err":"missing_arg","msg":"led must be 1 (green) or 2 (yellow)"}
+@038
+#038 bcast=0 len=55 {"v":1,"seq":32,"cmd":"identify","ok":true,"seconds":5}
+@039
+#039 bcast=0 len=90 {"v":1,"seq":33,"cmd":"identify","ok":false,"err":"bad_arg","msg":"seconds must be 1..60"}
+@040
+#040 bcast=0 len=56 {"v":1,"seq":34,"cmd":"reboot","ok":true,"delay_ms":100}
+@041
+#041 bcast=0 len=93 {"v":1,"seq":35,"cmd":"reboot","ok":false,"err":"bad_arg","msg":"delay_ms must be 100..5000"}
+@042
+#042 bcast=0 len=168 {"v":1,"seq":36,"cmd":"config_get","ok":true,"valid":true,"cfg_mode":"dhcp","static_ip":"0.0.0.0","static_mask":"0.0.0.0","static_gw":"0.0.0.0","name":"pic-eth-a1b2c3"}
+@043
+#043 bcast=0 len=185 {"v":1,"seq":37,"cmd":"config_set","ok":true,"valid":true,"cfg_mode":"dhcp","static_ip":"0.0.0.0","static_mask":"0.0.0.0","static_gw":"0.0.0.0","name":"bench-1","reboot_required":false}
+@044
+#044 bcast=0 len=129 {"v":1,"seq":38,"cmd":"config_set","ok":false,"err":"bad_arg","msg":"static mode needs a valid unicast ip and a contiguous mask"}
+@045
+#045 bcast=0 len=194 {"v":1,"seq":39,"cmd":"config_set","ok":true,"valid":true,"cfg_mode":"static","static_ip":"10.0.0.5","static_mask":"255.255.255.0","static_gw":"10.0.0.1","name":"bench-1","reboot_required":true}
+@046
+#046 bcast=0 len=129 {"v":1,"seq":40,"cmd":"config_set","ok":false,"err":"bad_arg","msg":"name: 1..31 chars A-Z a-z 0-9 '-', no leading/trailing '-'"}
+@047
+#047 bcast=0 len=194 {"v":1,"seq":41,"cmd":"config_reset","ok":true,"valid":false,"cfg_mode":"dhcp","static_ip":"0.0.0.0","static_mask":"0.0.0.0","static_gw":"0.0.0.0","name":"pic-eth-a1b2c3","reboot_required":true}
+@048
+#048 bcast=0 len=65 {"v":1,"seq":42,"cmd":"i2c_scan","ok":true,"found":[80,81,82,83]}
+@049
+#049 bcast=0 len=87 {"v":1,"seq":43,"cmd":"i2c_xfer","ok":true,"addr":80,"written":1,"data":"a0a1a2a3a4a5"}
+@050
+#050 bcast=0 len=117 {"v":1,"seq":44,"cmd":"i2c_xfer","ok":false,"err":"protected","msg":"0x50..0x57 is the on-board MAC/settings EEPROM"}
+@051
+#051 bcast=0 len=84 {"v":1,"seq":45,"cmd":"i2c_xfer","ok":false,"err":"i2c_nack","msg":"no acknowledge"}
+@052
+#052 bcast=0 len=99 {"v":1,"seq":46,"cmd":"i2c_xfer","ok":false,"err":"missing_arg","msg":"write and/or read required"}
+@053
+#053 bcast=0 len=231 {"v":1,"seq":0,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5}
+@054
+#054 bcast=0 len=88 {"v":1,"seq":0,"ok":false,"err":"bad_json","msg":"request must be one flat JSON object"}
+@055
+#055 bcast=0 len=232 {"v":1,"seq":48,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5}
+@056
+#056 bcast=0 len=88 {"v":1,"seq":0,"ok":false,"err":"bad_json","msg":"request must be one flat JSON object"}
+@057
+#057 bcast=0 len=88 {"v":1,"seq":0,"ok":false,"err":"bad_json","msg":"request must be one flat JSON object"}
+@058
+#058 bcast=0 len=86 {"v":1,"seq":51,"cmd":"stream","ok":false,"err":"unknown_cmd","msg":"unknown command"}
+@059
+#059 bcast=0 len=699 {"v":1,"seq":52,"cmd":"selftest","ok":true,"pass":true,"mask":0,"tests":[{"name":"clock","bit":0,"pass":true,"info":false,"detail":"sysclk 200.00 MHz"},{"name":"sosc","bit":1,"pass":true,"info":false,"detail":"32768 Hz running"},{"name":"eeprom_mac","bit":2,"pass":true,"info":false,"detail":"04:91:62:a1:b2:c3"},{"name":"phy_id","bit":3,"pass":true,"info":false,"detail":"addr 0 id 0007:c131"},{"name":"link","bit":4,"pass":true,"info":true,"detail":"100 Mbit/s full duplex"},{"name":"adc_vref","bit":5,"pass":true,"info":false,"detail":"AVDD 3301 mV"},{"name":"temp","bit":6,"pass":true,"info":false,"detail":"41.5 C"},{"name":"config","bit":7,"pass":true,"info":true,"detail":"stored settings"}]}
+@060
+#060 bcast=0 len=688 {"v":1,"seq":53,"cmd":"status","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.0.1","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":5,"build":"Dec  5 2026 12:40:11","mac_src":"eeprom","gw":"192.168.1.1","dns":"192.168.1.1","dhcp_server":"192.168.1.1","lease_s":3500,"cfg_mode":"dhcp","speed":100,"duplex":"full","phy_addr":0,"phy_id":"0007:c131","pwr_pin":1,"pwr_detect":true,"button":0,"temp_c":41.5,"vdd_mv":3301,"sysclk_hz":200000000,"reset":"por","wdt":true,"selftest":{"pass":true,"mask":0,"fail":[]},"counters":{"rx":1234,"tx":567,"rx_drop":1,"rx_err":0,"cmds":46},"leds":["on","auto"]}
+@061

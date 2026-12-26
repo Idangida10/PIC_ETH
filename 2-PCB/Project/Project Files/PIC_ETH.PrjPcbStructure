@@ -1,0 +1,12 @@
+Record=TopLevelDocument|FileName=01_COVER.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=02_BLOCK_DIAGRAM.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=03_POWER_TREE.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=04_SIGNAL_MAP.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=05_POE_PD_ISOLATED_5V.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=06_USB_C_POWER_MUX_3V3.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=07_MCU_POWER_CLOCK_RESET.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=07B_MCU_IO.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=08_ETHERNET_PHY.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=08B_ETHERNET_MAGJACK.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=09_IO_HEADERS_EEPROM.SchDoc|SheetNumber=11
+Record=NoMainPathDocument|SourceDocument=01_COVER.SchDoc|FileName=10_MECHANICAL.SchDoc|SheetNumber=12

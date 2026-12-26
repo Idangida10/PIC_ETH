@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+5-Software/Fimware/build/
+5-Software/Fimware/pic_eth.X/build/
+5-Software/Fimware/pic_eth.X/dist/
+5-Software/Fimware/pic_eth.X/nbproject/private/
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/

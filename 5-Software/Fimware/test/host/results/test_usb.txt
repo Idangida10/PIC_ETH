@@ -1,0 +1,283 @@
+---- banner ----
+PIC_ETH pic-eth-a1b2c3 FW 1.1.0 - type help<CR>
+pic_eth> 
+---- split json ----
+<CR>
+{"v":1,"seq":1,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.1.0","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1}<CR>
+
+---- too long ----
+{"v":1,"seq":0,"ok":false,"err":"too_long","msg":"request longer than 512 bytes"}<CR>
+
+---- echo + backspace ----
+helo<BS> <BS>p<CR>
+Commands (a line starting with { is a JSON request, as over UDP):<CR>
+  status                      board status<CR>
+  watch [ms] [full]           status line every ms (default 1000, min 100),<CR>
+                              'full' = whole status; any key stops<CR>
+  gpio                        all J3/J4 pins<CR>
+  gpio <pin>                  one pin (pin = J3.3, RB0, AN0, ...)<CR>
+  gpio <pin> in|out|an [up|down|none] [od] [0|1]   set the mode<CR>
+  gpio <pin> 0|1              drive an output pin<CR>
+  adc [pin]                   analog inputs (mV)<CR>
+  led                         LED modes<CR>
+  led 1|2 auto|on|off|blink   set LED 1 (green) or 2 (yellow)<CR>
+  identify [s]                blink both LEDs (default 10 s)<CR>
+  selftest                    run the self-test<CR>
+  config                      stored network settings<CR>
+  config set <key> <value> ... [apply]<CR>
+                              keys: ip_mode dhcp|static, ip, mask, gw, name<CR>
+  config reset                factory network settings (asks y/N)<CR>
+  i2c scan                    I2C addresses that answer<CR>
+  reboot                      restart the board (asks y/N)<CR>
+  version                     firmware version<CR>
+Any baud rate works, e.g. 921600 or 3000000: the port is virtual and the<CR>
+real speed is the USB full-speed bus, 12 Mbit/s.<CR>
+pic_eth> 
+---- edited JSON ----
+x<BS> <BS>{"cmd":"discover","seq":12}<CR>
+{"v":1,"seq":12,"cmd":"discover","ok":true,"board":"PIC_ETH","hw":"B","fw":"1.1.0","name":"pic-eth-a1b2c3","mac":"04:91:62:a1:b2:c3","ip":"192.168.1.57","mask":"255.255.255.0","ip_mode":"dhcp","link":true,"power":"poe","uptime_s":1}<CR>
+pic_eth> 
+---- version ----
+version<CR>
+PIC_ETH firmware 1.1.0 (build Dec  5 2026 12:40:14), protocol 1, board hw B<CR>
+USB 04d8:000a CDC-ACM, full speed<CR>
+pic_eth> 
+---- status ----
+status<CR>
+PIC_ETH pic-eth-a1b2c3   hw B   FW 1.1.0   build Dec  5 2026 12:40:13<CR>
+  power      poe   (PWR_SRC_POE pin 1)<CR>
+  ethernet   link up, 100 Mbit/s full duplex   PHY addr 0 id 0007:c131<CR>
+  mac        04:91:62:a1:b2:c3 (eeprom)<CR>
+  ipv4       192.168.1.57 / 255.255.255.0   gw 192.168.1.1   dns 192.168.1.1<CR>
+  ip mode    dhcp (stored: dhcp)   server 192.168.1.1   lease 3500 s<CR>
+  usb        full speed, port open (DTR), baud 921600 (any value works)<CR>
+             rx 2264 B   tx 6172 B   dropped lines 0<CR>
+  temp       41.5 C   avdd 3301 mV   sysclk 200.00 MHz<CR>
+  uptime     0d 00:00:01 (1 s)<CR>
+  reset      por   watchdog on<CR>
+  selftest   PASS   (fail mask 0x0000)<CR>
+  counters   frames rx 1234 tx 567   dropped 1   errors 0   commands 13<CR>
+  leds       1 green auto   2 yellow auto   button released<CR>
+pic_eth> 
+---- gpio ----
+gpio<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RB0   J3.3   AN0   analog  none  no   -<CR>
+  RB1   J3.4   AN1   analog  none  no   -<CR>
+  RB2   J3.5   AN2   analog  none  no   -<CR>
+  RB3   J3.6   AN3   analog  none  no   -<CR>
+  RB4   J3.7   AN4   analog  none  no   -<CR>
+  RB5   J3.8   AN45  analog  none  no   -<CR>
+  RB8   J3.9   AN48  analog  none  no   -<CR>
+  RB9   J3.10  AN49  analog  none  no   -<CR>
+  RB10  J3.11  AN5   analog  none  no   -<CR>
+  RB11  J3.12  AN6   analog  none  no   -<CR>
+  RB12  J3.13  AN7   analog  none  no   -<CR>
+  RG6   J4.3   -     in      none  no   0<CR>
+  RG7   J4.4   -     in      none  no   0<CR>
+  RG8   J4.5   -     in      none  no   0<CR>
+  RG9   J4.6   -     in      none  no   0<CR>
+  RD9   J4.7   -     in      none  no   0<CR>
+  RD10  J4.8   -     in      none  no   0<CR>
+  RD2   J4.9   -     in      none  no   0<CR>
+  RD3   J4.10  -     in      none  no   0<CR>
+  RF3   J4.16  -     in      none  no   0<CR>
+pic_eth> 
+---- gpio j3.3 ----
+gpio j3.3<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RB0   J3.3   AN0   analog  none  no   -<CR>
+pic_eth> 
+---- gpio RG6 out 1 ----
+gpio RG6 out 1<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RG6   J4.3   -     out     none  no   1<CR>
+pic_eth> 
+---- gpio RG6 0 ----
+gpio RG6 0<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RG6   J4.3   -     out     none  no   0<CR>
+pic_eth> 
+---- gpio RG7 in up ----
+gpio RG7 in up<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RG7   J4.4   -     in      up    no   1<CR>
+pic_eth> 
+---- gpio RG8 out od 1 ----
+gpio RG8 out od 1<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RG8   J4.5   -     out     none  yes  1<CR>
+pic_eth> 
+---- gpio RB1 an ----
+gpio RB1 an<CR>
+  pin   header adc   mode    pull  od   value<CR>
+  RB1   J3.4   AN1   analog  none  no   -<CR>
+pic_eth> 
+---- gpio X9 ----
+gpio X9<CR>
+error: unknown pin (use e.g. RB0, J3.3 or AN0) (bad_pin)<CR>
+pic_eth> 
+---- gpio RG6 sideways ----
+gpio RG6 sideways<CR>
+usage: gpio <pin> in|out|an [up|down|none] [od] [0|1]   or   gpio <pin> 0|1<CR>
+pic_eth> 
+---- adc ----
+adc<CR>
+  vref 3301 mV<CR>
+  pin   header ch     raw    mV<CR>
+  RB0   J3.3   AN0    7      6<CR>
+  RB1   J3.4   AN1    44     35<CR>
+  RB2   J3.5   AN2    81     65<CR>
+  RB3   J3.6   AN3    118    95<CR>
+  RB4   J3.7   AN4    155    125<CR>
+  RB5   J3.8   AN45   1672   1348<CR>
+  RB8   J3.9   AN48   1783   1437<CR>
+  RB9   J3.10  AN49   1820   1467<CR>
+  RB10  J3.11  AN5    192    155<CR>
+  RB11  J3.12  AN6    229    185<CR>
+  RB12  J3.13  AN7    266    214<CR>
+pic_eth> 
+---- adc AN1 ----
+adc AN1<CR>
+  vref 3301 mV<CR>
+  pin   header ch     raw    mV<CR>
+  RB1   J3.4   AN1    44     35<CR>
+pic_eth> 
+---- adc RG6 ----
+adc RG6<CR>
+error: pin is not in mode analog (use gpio_mode) (pin_mode)<CR>
+pic_eth> 
+---- led ----
+led<CR>
+  LED 1 (green)  auto<CR>
+  LED 2 (yellow) auto<CR>
+pic_eth> 
+---- led 1 on ----
+led 1 on<CR>
+  LED 1 (green): on<CR>
+pic_eth> 
+---- led 2 blink ----
+led 2 blink<CR>
+  LED 2 (yellow): blink<CR>
+pic_eth> 
+---- led 3 on ----
+led 3 on<CR>
+usage: led 1|2 auto|on|off|blink<CR>
+pic_eth> 
+---- led 1 auto ----
+led 1 auto<CR>
+  LED 1 (green): auto<CR>
+pic_eth> 
+---- identify 5 ----
+identify 5<CR>
+  identify: both LEDs alternate for 5 s<CR>
+pic_eth> 
+---- identify ----
+identify<CR>
+  identify: both LEDs alternate for 10 s<CR>
+pic_eth> 
+---- selftest ----
+selftest<CR>
+  selftest PASS   (fail mask 0x0000)<CR>
+  bit  test        class  result  detail<CR>
+    0  clock       fault  pass    sysclk 200.00 MHz<CR>
+    1  sosc        fault  pass    32768 Hz running<CR>
+    2  eeprom_mac  fault  pass    04:91:62:a1:b2:c3<CR>
+    3  phy_id      fault  pass    addr 0 id 0007:c131<CR>
+    4  link        info   yes     100 Mbit/s full duplex<CR>
+    5  adc_vref    fault  pass    AVDD 3301 mV<CR>
+    6  temp        fault  pass    41.5 C<CR>
+    7  config      info   yes     stored settings<CR>
+    8  usb         info   yes     clock ok, configured, port open<CR>
+pic_eth> 
+---- config ----
+config<CR>
+  stored     yes<CR>
+  ip_mode    dhcp<CR>
+  static     ip 0.0.0.0   mask 0.0.0.0   gw 0.0.0.0<CR>
+  name       pic-eth-a1b2c3<CR>
+pic_eth> 
+---- config set name bench-2 ----
+config set name bench-2<CR>
+  stored     yes<CR>
+  ip_mode    dhcp<CR>
+  static     ip 0.0.0.0   mask 0.0.0.0   gw 0.0.0.0<CR>
+  name       bench-2<CR>
+  saved; takes effect after 'reboot' (or add 'apply')<CR>
+pic_eth> 
+---- config set ip_mode static ----
+config set ip_mode static<CR>
+error: static mode needs a valid unicast ip and a contiguous mask (bad_arg)<CR>
+pic_eth> 
+---- config set ip_mode static ip 10.0.0.9 mask 255.255.255.0 gw 10.0.0.1 apply ----
+config set ip_mode static ip 10.0.0.9 mask 255.255.255.0 gw 10.0.0.1 apply<CR>
+  stored     yes<CR>
+  ip_mode    static<CR>
+  static     ip 10.0.0.9   mask 255.255.255.0   gw 10.0.0.1<CR>
+  name       bench-2<CR>
+  saved<CR>
+pic_eth> 
+---- config set name -bad- ----
+config set name -bad-<CR>
+error: name: 1..31 chars A-Z a-z 0-9 '-', no leading/trailing '-' (bad_arg)<CR>
+pic_eth> 
+---- i2c scan ----
+i2c scan<CR>
+  I2C5 (on-board bus): 0x50 0x51 0x52 0x53<CR>
+pic_eth> 
+---- i2c ----
+i2c<CR>
+usage: i2c scan   (transfers: JSON {"cmd":"i2c_xfer",...})<CR>
+pic_eth> 
+---- watch 5 ----
+watch 5<CR>
+usage: watch [ms] [full] | watch off   (ms 100..3600000)<CR>
+pic_eth> 
+---- watch off ----
+watch off<CR>
+watch off<CR>
+pic_eth> 
+---- foo ----
+foo<CR>
+unknown command 'foo' - type help<CR>
+pic_eth> 
+---- watch start ----
+watch 200<CR>
+watch every 200 ms - press any key to stop<CR>
+   uptime s power   link ip               temp  avdd  J3 3..13     J4 3..16   RB0  RB1  RB2  RB3  RB4  RB5  RB8  RB9 RB10 RB11 RB12<CR>
+        1.1 poe     100F 192.168.1.57     41.5  3301  aaaaaaaaaaa  000000000    6   35   65   95  125 1348 1437 1467  155  185  214<CR>
+
+---- watch off while watching ----
+watch stopped<CR>
+pic_eth> watch off<CR>
+watch off<CR>
+pic_eth> 
+stalled host: 254 lines dropped, 6118 bytes pending
+---- stream start ----
+{"v":1,"seq":31,"cmd":"stream","ok":true,"period_ms":100,"full":false}<CR>
+{"v":1,"event":"stream","n":0,"t_ms":33339,"uptime_s":33,"power":"poe","link":true,"speed":100,"duplex":"full","ip":"192.168.1.57","ip_mode":"dhcp","temp_c":41.5,"vdd_mv":3301,"io":0,"analog":2047,"adc":{"RB0":6,"RB1":35,"RB2":65,"RB3":95,"RB4":125,"RB5":1348,"RB8":1437,"RB9":1467,"RB10":155,"RB11":185,"RB12":214},"drops":254}<CR>
+
+---- event during typing ----
+<CR>
+{"v":1,"event":"button","mac":"04:91:62:a1:b2:c3"}<CR>
+pic_eth> sta
+worst-case status: 1061 bytes (limit 1456)
+---- worst-case status text ----
+status<CR>
+PIC_ETH abcdefghijklmnopqrstuvwxyz-1234   hw B   FW 1.1.0   build Dec  5 2026 12:40:13<CR>
+  power      poe   (PWR_SRC_POE pin 1)<CR>
+  ethernet   link up, 100 Mbit/s full duplex   PHY addr 0 id 0007:c131<CR>
+  mac        04:91:62:a1:b2:c3 (derived)<CR>
+  ipv4       169.254.254.254 / 255.255.0.0   gw 255.255.255.255   dns 255.255.255.255<CR>
+  ip mode    linklocal (stored: dhcp)<CR>
+  usb        full speed, port open (DTR), baud 4294967295 (any value works)<CR>
+             rx 6 B   tx 4000000008 B   dropped lines 0<CR>
+  temp       41.5 C   avdd 3301 mV   sysclk 200.00 MHz<CR>
+  uptime     0d 01:02:04 (3724 s)<CR>
+  reset      exception, code 13 at 0x9d001234   watchdog on<CR>
+  selftest   FAIL   (fail mask 0x01ff: clock sosc eeprom_mac phy_id link adc_vref temp config usb)<CR>
+  counters   frames rx 4294967295 tx 4294967295   dropped 4294967294   errors 4294967295   commands 52<CR>
+  leds       1 green blink   2 yellow blink   button released<CR>
+pic_eth> 
+
+204 checks passed, 0 failed

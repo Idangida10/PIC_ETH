@@ -1,0 +1,20 @@
+DRC Rules Export File for PCB: C:\Users\Public\pic_analysis\proj\PIC_ETH.PcbDoc
+RuleKind=Width|RuleName=Adom Adom PoE QFN escape width|Scope=Board|Minimum=5.91
+RuleKind=Width|RuleName=Adom Pair ETH_RX_P ETH_RX_N|Scope=Board|Minimum=4.76
+RuleKind=Width|RuleName=Adom ETH_TXW width|Scope=Board|Minimum=5.12
+RuleKind=Width|RuleName=Adom SIG width|Scope=Board|Minimum=5.00
+RuleKind=Width|RuleName=Adom PWR_1A width|Scope=Board|Minimum=5.91
+RuleKind=Width|RuleName=Adom GND_ALL width|Scope=Board|Minimum=5.91
+RuleKind=Clearance|RuleName=Adom PoE isolation C16|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom PoE isolation C15|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom PoE isolation U2|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom PoE isolation T1|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom PoE isolation J2|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom PoE isolation|Scope=Board|Minimum=78.74
+RuleKind=Clearance|RuleName=Adom switch nodes|Scope=Board|Minimum=11.81
+RuleKind=Width|RuleName=Adom POE_PRI width|Scope=Board|Minimum=7.87
+RuleKind=Width|RuleName=Adom PWR_2A width|Scope=Board|Minimum=9.84
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=4.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=6.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0

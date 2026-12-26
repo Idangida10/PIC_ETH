@@ -1,0 +1,63 @@
+case   0: 1 reply(ies) | same after: fw/build version string
+case   1: 1 reply(ies) | same after: fw/build version string
+case   2: 0 reply(ies) | identical
+case   3: 0 reply(ies) | identical
+case   4: 0 reply(ies) | identical
+case   5: 1 reply(ies) | same after: fw/build version string
+case   6: 1 reply(ies) | same after: fw/build version string; status "usb" block (new)
+case   7: 1 reply(ies) | same after: fw/build version string; status "usb" block (new)
+case   8: 1 reply(ies) | same after: fw/build version string; status "usb" block (new)
+case   9: 1 reply(ies) | same after: fw/build version string; status "usb" block (new)
+case  10: 1 reply(ies) | identical
+case  11: 0 reply(ies) | identical
+case  12: 1 reply(ies) | identical
+case  13: 1 reply(ies) | identical
+case  14: 0 reply(ies) | identical
+case  15: 1 reply(ies) | same after: fw/build version string
+case  16: 1 reply(ies) | same after: fw/build version string
+case  17: 0 reply(ies) | identical
+case  18: 0 reply(ies) | identical
+case  19: 0 reply(ies) | identical
+case  20: 1 reply(ies) | identical
+case  21: 1 reply(ies) | identical
+case  22: 1 reply(ies) | identical
+case  23: 1 reply(ies) | identical
+case  24: 1 reply(ies) | identical
+case  25: 1 reply(ies) | identical
+case  26: 1 reply(ies) | identical
+case  27: 1 reply(ies) | identical
+case  28: 1 reply(ies) | identical
+case  29: 1 reply(ies) | identical
+case  30: 1 reply(ies) | identical
+case  31: 1 reply(ies) | identical
+case  32: 1 reply(ies) | identical
+case  33: 1 reply(ies) | identical
+case  34: 1 reply(ies) | identical
+case  35: 1 reply(ies) | identical
+case  36: 1 reply(ies) | identical
+case  37: 1 reply(ies) | identical
+case  38: 1 reply(ies) | identical
+case  39: 1 reply(ies) | identical
+case  40: 1 reply(ies) | identical
+case  41: 1 reply(ies) | identical
+case  42: 1 reply(ies) | identical
+case  43: 1 reply(ies) | identical
+case  44: 1 reply(ies) | identical
+case  45: 1 reply(ies) | identical
+case  46: 1 reply(ies) | identical
+case  47: 1 reply(ies) | identical
+case  48: 1 reply(ies) | identical
+case  49: 1 reply(ies) | identical
+case  50: 1 reply(ies) | identical
+case  51: 1 reply(ies) | identical
+case  52: 1 reply(ies) | identical
+case  53: 1 reply(ies) | same after: fw/build version string
+case  54: 1 reply(ies) | identical
+case  55: 1 reply(ies) | same after: fw/build version string
+case  56: 1 reply(ies) | identical
+case  57: 1 reply(ies) | identical
+case  58: 1 reply(ies) | expected: "stream" unknown_cmd -> not_supported (USB only)
+case  59: 1 reply(ies) | same after: selftest "usb" item, bit 8 (new)
+case  60: 1 reply(ies) | same after: fw/build version string; status "usb" block (new)
+case  61: 0 reply(ies) | identical
+62 cases: 48 identical, 14 expected differences, 0 unexpected
